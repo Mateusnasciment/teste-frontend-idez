@@ -1,0 +1,166 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Design System - Fintech Style com Cores da UI */
+@layer base {
+  /* Tema Claro (Light Mode) */
+  :root {
+    /* Cores principais da paleta */
+    --background: 0 0% 94%;         /* #f0f0f0 Gallery */
+    --foreground: 0 0% 20%;          /* #333333 Mine Shaft */
+    
+    /* Cards e superfícies */
+    --card: 0 0% 100%;               /* #ffffff White */
+    --card-foreground: 0 0% 20%;     /* #333333 Mine Shaft */
+    --popover: 0 0% 100%;            /* #ffffff White */
+    --popover-foreground: 0 0% 20%;  /* #333333 Mine Shaft */
+    
+    /* Cores primárias - Outrageous Orange */
+    --primary: 11 100% 61%;          /* #fa5a3c Outrageous Orange */
+    --primary-foreground: 0 0% 98%;  /* #ffffff White */
+    
+    /* Cores secundárias - Santas Gray */
+    --secondary: 210 10% 85%;        /* #d6d6d6 */
+    --secondary-foreground: 0 0% 20%; /* #333333 Mine Shaft */
+    
+    /* Muted - Westar */
+    --muted: 35 10% 88%;             /* #e6e1db Westar */
+    --muted-foreground: 215 4% 47%;  /* #a0a0a2 Santas Gray */
+    
+    /* Accent - Cerulean */
+    --accent: 193 96% 41%;           /* #02a0cd Cerulean */
+    --accent-foreground: 0 0% 100%;  /* #ffffff White */
+    
+    /* Destructive - Red Berry */
+    --destructive: 358 100% 31%;     /* #8f1200 Red Berry */
+    --destructive-foreground: 0 0% 100%; /* #ffffff White */
+    
+    /* Border e Input */
+    --border: 35 10% 88%;            /* #e6e1db Westar */
+    --input: 35 10% 88%;             /* #e6e1db Westar */
+    --ring: 193 96% 41%;             /* #02a0cd Cerulean */
+    
+    /* Cores adicionais para gráficos e status */
+    --success: 174 62% 63%;          /* #6ed3f3 Malibu (usado como success) */
+    --success-foreground: 0 0% 20%;  /* #333333 */
+    --warning: 43 76% 56%;           /* #d6b946 Old Gold */
+    --warning-foreground: 0 0% 20%;  /* #333333 */
+    
+    --radius: 0.5rem;
+  }
+
+  /* Tema Escuro (Dark Mode) */
+  .dark {
+    /* Cores principais da paleta escura */
+    --background: 210 20% 6%;        /* #071417 Firefly */
+    --foreground: 0 0% 94%;          /* #f0f0f0 Gallery */
+    
+    /* Cards e superfícies */
+    --card: 210 20% 6%;              /* #071417 Firefly */
+    --card-foreground: 0 0% 94%;     /* #f0f0f0 Gallery */
+    --popover: 210 20% 6%;           /* #071417 Firefly */
+    --popover-foreground: 0 0% 94%;  /* #f0f0f0 Gallery */
+    
+    /* Cores primárias - Flame Pea */
+    --primary: 11 100% 61%;          /* #e45c40 Flame Pea */
+    --primary-foreground: 0 0% 98%;  /* #ffffff White */
+    
+    /* Cores secundárias - Dorado */
+    --secondary: 28 18% 33%;         /* #5b514b Dorado */
+    --secondary-foreground: 0 0% 94%; /* #f0f0f0 Gallery */
+    
+    /* Muted - Tuatara */
+    --muted: 210 10% 20%;            /* #343433 Tuatara */
+    --muted-foreground: 0 0% 57%;    /* #949292 Dusty Gray */
+    
+    /* Accent - Curious Blue */
+    --accent: 193 84% 43%;           /* #1caad0 Curious Blue */
+    --accent-foreground: 0 0% 100%;  /* #ffffff White */
+    
+    /* Destructive - Tonys Pink (usado como destructive no dark) */
+    --destructive: 11 100% 61%;      /* #e4907d Tonys Pink */
+    --destructive-foreground: 0 0% 100%; /* #ffffff White */
+    
+    /* Border e Input */
+    --border: 210 10% 20%;           /* #343433 Tuatara */
+    --input: 210 10% 20%;            /* #343433 Tuatara */
+    --ring: 193 84% 43%;             /* #1caad0 Curious Blue */
+    
+    /* Cores adicionais para gráficos e status */
+    --success: 193 84% 43%;          /* #1caad0 Curious Blue */
+    --success-foreground: 0 0% 94%;  /* #f0f0f0 Gallery */
+    --warning: 43 76% 56%;           /* #d6b946 Old Gold */
+    --warning-foreground: 0 0% 94%;  /* #f0f0f0 Gallery */
+    
+    --radius: 0.5rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+  
+  /* Transição suave entre temas */
+  body * {
+    transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+  }
+}
+
+/* Utilitários para Fintech */
+@layer components {
+  .currency-input {
+    @apply font-mono text-right;
+  }
+
+  .transaction-positive {
+    @apply text-[#1caad0] font-medium; /* Curious Blue para positivo */
+  }
+
+  .transaction-negative {
+    @apply text-[#e45c40] font-medium; /* Flame Pea para negativo */
+  }
+
+  .skeleton {
+    @apply animate-pulse bg-muted rounded;
+  }
+  
+  /* Efeitos de hover específicos para os temas */
+  .theme-card {
+    @apply bg-card border-border rounded-lg shadow-sm;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  
+  .theme-card:hover {
+    @apply shadow-md;
+    transform: translateY(-2px);
+  }
+}
+
+/* Scrollbar personalizada */
+@layer utilities {
+  .scrollbar-thin {
+    scrollbar-width: thin;
+    scrollbar-color: hsl(var(--muted)) transparent;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    background-color: hsl(var(--muted));
+    border-radius: 3px;
+  }
+}
