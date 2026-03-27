@@ -1,5 +1,7 @@
 # Digital Account Dashboard 💰
 
+![alt text](image.png)
+
 Dashboard financeiro inteligente construído com React 19, TypeScript e Clean Architecture.
 
 [![Status](https://img.shields.io/badge/status-concluído-success)]()
