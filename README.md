@@ -6,16 +6,7 @@ Dashboard financeiro inteligente construído com React 19, TypeScript e Clean Ar
 [![React](https://img.shields.io/badge/React-19.2.0-blue)]()
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.6.2-blue)]()
 
-## ✅ Teste Técnico iDex - 100% Concluído
-
-**Documentação completa:**
-- 📄 [Resumo Executivo](RESUMO_EXECUTIVO.md)
-- 📋 [Conformidade](TESTE_TECNICO_CONFORMIDADE.md)
-- 🏗️ [Arquitetura & S.O.L.I.D.](ARQUITETURA_SOLID.md)
-- 🔒 [Segurança](SEGURANCA.md)
-- 🎨 [Guia de Cores](GUIA_CORES.md)
-
----
+## ✅ Teste Técnico iDex
 
 ## ✨ Features
 
@@ -66,8 +57,6 @@ src/
 - **Domain** - Types, Schemas (Zod), Rules
 - **Infrastructure** - API, MSW, Utils
 
-[Ver detalhes completos →](ARQUITETURA_SOLID.md)
-
 ---
 
 ## 🛡️ Segurança
@@ -77,8 +66,6 @@ src/
 - ✅ XSS/CSRF protection
 - ✅ Rate limiting
 - ✅ Sanitização de dados
-
-[Ver detalhes completos →](SEGURANCA.md)
 
 ---
 
@@ -124,17 +111,6 @@ npm run test:coverage
 
 ---
 
-## 🎯 Requisitos Implementados
-
-- [x] Dashboard com resumo financeiro
-- [x] Listagem com paginação e filtros
-- [x] Cadastro de transações
-- [x] API mockada (MSW)
-- [x] Testes unitários
-- [x] Documentação completa
-
----
-
 ## 📚 Documentação
 
 | Arquivo | Descrição |
@@ -151,7 +127,6 @@ npm run test:coverage
 ## 🚀 Melhorias Futuras
 
 
-- [ ] CI/CD pipeline
 - [ ] Gráficos avançados
 
 ---
